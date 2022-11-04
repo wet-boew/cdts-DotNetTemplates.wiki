@@ -17,7 +17,7 @@ https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/-/re
 # About this Guide
 This guide provides the details of the .Net and Java Web Template, how to install them, steps for your web pages and the description of the options and properties offered by the Templates.
 
-> You will also find the same description of the properties and options of the template on the sample pages. The **code samples** can be found in the their respective projects. You can fork and clone them to run and experiment with it. See the [Samples](Documentation/samples) page for more details.
+> You will also find the same description of the properties and options of the template on the sample pages. The **code samples** can be found in the their respective projects. You can fork and clone them to run and experiment with it. See the [Samples](samples) page for more details.
 
 # System Requirements
 - .NET Core 2.1 or 3.0 is required for the CoreMVC template.

@@ -8,7 +8,7 @@ ESDC Developers can use the internal NuGet Source External developers can downlo
 
 ## External Developers
 
-**See the [latest release details](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/-/releases) for WebForms (ASPX), MVC and CoreMVC.**
+**See the [latest release details](https://github.com/wet-boew/cdts-DotNetTemplates/releases) for WebForms (ASPX), MVC and CoreMVC.**
 
 #### Previous versions
 > **WebForms (ASPX):** [GoC.WebTemplate-WebForms.1.31.2.zip](uploads/b3c9c1785f003d1d4ea0aba957edc692/GoC.WebTemplate-WebForms.1.31.2.zip)     
@@ -88,8 +88,8 @@ Sample code can be referenced by forking the respective project:
     "environment": "AKAMAI" //change to the appropriate environment for your application
   }
   ```
-  - See all the available [Environments](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/wikis/Enviornments)
-  - See [Configurations](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/wikis/Documentation/configurations) for all the other configurations you can add to this section.
+  - See all the available [Environments](Enviornments)
+  - See [Configurations](configurations) for all the other configurations you can add to this section.
 
 ### Next Steps (Implementation): 
-Now that the template packages have been successfully installed, please see [Implementation](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/wikis/Documentation/Implementation) for the remaining implementation steps. 
+Now that the template packages have been successfully installed, please see [Implementation](Implementation) for the remaining implementation steps. 

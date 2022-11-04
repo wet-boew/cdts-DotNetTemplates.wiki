@@ -12,7 +12,7 @@
 
 ## .NET Core Support in 2.0
 
-The templates have been updated to support .NET Core! There were a number of breaking changes made to make this work, please review the [2.0 Migration document](Documentation/2.0-Migration) when updating.
+The templates have been updated to support .NET Core! There were a number of breaking changes made to make this work, please review the [2.0 Migration document](2.0-Migration) when updating.
 
 Please note that when using Visual Studio, 2017 or later is required to add the .Net Standard NuGet dependencies (#356). [See the Microsoft documentation](https://docs.microsoft.com/en-us/dotnet/standard/net-standard#net-standard-libraries-and-visual-studio). 
 

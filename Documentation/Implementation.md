@@ -28,7 +28,7 @@ For the **Controller** there are 2 implementation options:
 
 ## For CoreMVC
 
-_CoreMVC has some manual installation steps, make sure you have done all the additional [CoreMVC installation](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/wikis/Documentation/installation#coremvc-additional-steps) steps._
+_CoreMVC has some manual installation steps, make sure you have done all the additional [CoreMVC installation](https://github.com/wet-boew/cdts-DotNetTemplates/wiki/installation#coremvc-additional-steps) steps._
 
 For the **Views** ensure you are using one of the provided Layout files that can be referenced by `~\Views\GoC.WebTemplate\`
 
@@ -55,4 +55,4 @@ The web template does manage the language toggle and stores the users language i
 
 ### Configurations
 
-The web template can be adapted to suit your needs, please review the [configurations](Documentation/configurations) and properties of the template.
+The web template can be adapted to suit your needs, please review the [configurations](configurations) and properties of the template.
