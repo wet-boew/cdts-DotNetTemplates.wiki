@@ -1,11 +1,11 @@
 # Documentation
-- [Overview](Documentation/Overview)
-- [CDTS](Documentation/Cdts)
-- [Installation](Documentation/Installation)
-- [Implementation](Documentation/Implementation)
-- [Configurations](Documentation/Configurations)
-- [Samples](Documentation/Samples)
-- [Releasing (for developers)](Documentation/Releasing)
+- [Overview](Overview)
+- [CDTS](Cdts)
+- [Installation](Installation)
+- [Implementation](Implementation)
+- [Configurations](Configurations)
+- [Samples](Samples)
+- [Releasing (for developers)](Releasing)
 
 
 # Major Notable Updates

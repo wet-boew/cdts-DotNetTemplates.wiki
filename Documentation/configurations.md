@@ -6,7 +6,7 @@ See [CDTS Web Template Configurations](http://www.gcpedia.gc.ca/wiki/CDTS_Web_Te
 
 ## Setting the Enviornment
 
-`environment` is **required**, and sets the environment to be used on the application. See the available [Environments](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/wikis/Enviornments).
+`environment` is **required**, and sets the environment to be used on the application. See the available [Environments](Enviornments).
 
 ## Setting the Fallback files location
 
