@@ -37,10 +37,8 @@ If you want to know the specific version of CDTS or WET-BOEW that you are implem
   - Click "Install".
 - After the installation is complete, close the NuGet Window.
 
-Sample code can be referenced by forking the respective project:
-- [WebForms (ASPX) Sample](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/dotnet-webforms-sample)
-- [MVC Sample](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/dotnet-mvc-sample)
-- [CoreMVC Sample](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/dotnet-coremvc-sample)
+Sample code can be within the solution:
+- [Samples](https://github.com/wet-boew/cdts-DotNetTemplates/tree/master/samples)
 
 ### For WebForms (ASPX):
 - Added a reference to the `GoC.WebTemplate.Components.dll`, `GoC.WebTemplate.Components.Framework.dll` and `GoC.WebTemplate.WebForms.dll`

@@ -12,7 +12,7 @@ These Web Templates will:
 - provide the features in the language of the application (.Net or Java);
 
 # Change Logs
-https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/-/releases
+https://github.com/wet-boew/cdts-DotNetTemplates/blob/master/CHANGELOG.md
 
 # About this Guide
 This guide provides the details of the .Net and Java Web Template, how to install them, steps for your web pages and the description of the options and properties offered by the Templates.
