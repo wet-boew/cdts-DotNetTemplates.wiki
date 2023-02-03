@@ -36,7 +36,7 @@ For the **Controller** there are 2 implementation options:
 1. Use `GoC.WebTemplate.CoreMVC.WebTemplateBaseController` to inherit your controller.
    Set your controller's constructor to have the `ModelAccessor` injected and passed to the inherited base controller:
    ```csharp
-   public TestLayoutsController(GoC.WebTemplate.Components.Core.Services.ModelAccessor modelAccessor)
+   public TestLayoutsController(GoC.WebTemplate.Components.Core.Services.IModelAccessor modelAccessor)
             : base(modelAccessor) { }
    ```
 
