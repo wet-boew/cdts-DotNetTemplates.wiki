@@ -29,11 +29,19 @@ public override RedirectResult Redirect(string targetUrl)
 {
     //add any necessary clean up code (clear session, logout user, etc...)
  
+    //NOTE: We MUST check the redirect link to make sure there isn't a malicious attempt to redirect a user to an undesired site
+    //Create a list of domains that are accepted to redirect to
+    List<string> acceptedDomains = new List<string>();
+    acceptedDomains.Add("gccode.ssc-spc.gc.ca");
+    acceptedDomains.Add("google.ca");
+
+    // decide how you want to handle this situation if targetUrl is null/empty
+    if (string.IsNullOrEmpty(targetUrl)) throw new ApplicationException("targetUrl must be specified.");
+    var uri = new Uri(targetUrl);
+
     //redirect user to link they had clicked
-    if (!string.IsNullOrEmpty(targetUrl)) return base.Redirect(targetUrl);
- 
-    // decide how you want to handle this situation
-    throw new ApplicationException("targetUrl must be specified.");
+    if (acceptedDomains.Contains(uri.Host)) return base.Redirect(targetUrl);
+    throw new ApplicationException("Unable to redirect to targetUrl specified. Make sure the targetUrl is part of the accepted domain list.");
 }
 ```
 
@@ -47,16 +55,24 @@ public override RedirectResult Redirect(string targetUrl)
 ```csharp
 public ActionResult Redirect()
 {
-   //this page has no visual and will not be displayed to the user
-   string targetURL = Server.HtmlDecode(Request.QueryString.Get("targetUrl"));
+    //this page has no visual and will not be displayed to the user
+    string targetURL = Server.HtmlDecode(Request.QueryString.Get("targetUrl"));
     
-   //add any necessary clean up code (clear session, logout user, etc...)
+    //add any necessary clean up code (clear session, logout user, etc...)
 
-   //redirect user to link they had clicked
-   if (!string.IsNullOrEmpty(targetURL)) return Redirect(targetURL);
-    
-   // decide how you want to handle this situation
-   throw new ApplicationException("targetURL must be specified.");
+    //NOTE: We MUST check the redirect link to make sure there isn't a malicious attempt to redirect a user to an undesired site
+    //Create a list of domains that are accepted to redirect to
+    List<string> acceptedDomains = new List<string>();
+    acceptedDomains.Add("gccode.ssc-spc.gc.ca");
+    acceptedDomains.Add("google.ca");
+
+    // decide how you want to handle this situation if targetURL is null/empty
+    if (string.IsNullOrEmpty(targetURL)) throw new ApplicationException("targetURL must be specified.");
+    var uri = new Uri(targetURL);
+
+    //redirect user to link they had clicked
+    if (acceptedDomains.Contains(uri.Host)) return Redirect(targetURL);
+    throw new ApplicationException("Unable to redirect to targetURL specified. Make sure the targetURL is part of the accepted domain list.");
 }
 ```
 ## **ASP - How to implement:**
@@ -69,15 +85,23 @@ public ActionResult Redirect()
 ```csharp
 protected void Page_Load(object sender, EventArgs e)
 {
-   //this page has no visual and will not be displayed to the user
-   string targetURL = Server.HtmlDecode(this.Request.QueryString.Get("targetUrl"));
+    //this page has no visual and will not be displayed to the user
+    string targetURL = Server.HtmlDecode(this.Request.QueryString.Get("targetUrl"));
 
-   //add any necessary clean up code (clear session, logout user, etc...)
+    //add any necessary clean up code (clear session, logout user, etc...)
 
-   //redirect user to link they had clicked
-   if (!string.IsNullOrEmpty(targetURL)) Response.Redirect(targetURL);
+    //NOTE: We MUST check the redirect link to make sure there isn't a malicious attempt to redirect a user to an undesired site
+    //Create a list of domains that are accepted to redirect to
+    List<string> acceptedDomains = new List<string>();
+    acceptedDomains.Add("gccode.ssc-spc.gc.ca");
+    acceptedDomains.Add("google.ca");
 
-   // decide how you want to handle this situation
-   throw new ApplicationException("targetURL must be specified.");
+    // decide how you want to handle this situation if targetUrl is null/empty
+    if (string.IsNullOrEmpty(targetURL)) throw new ApplicationException("targetURL must be specified.");
+    var uri = new Uri(targetURL);
+
+    //redirect user to link they had clicked
+    if (acceptedDomains.Contains(uri.Host)) return Response.Redirect(targetURL);
+    throw new ApplicationException("Unable to redirect to targetURL specified. Make sure the targetURL is part of the accepted domain list.");
 }
 ```
